@@ -4,6 +4,12 @@ All notable project changes should be documented here.
 
 ## Unreleased
 
+### Tests
+
+- Add unit coverage for the formatting, file-size, relative-time, and path helpers
+  (`formatBytes`, `fileSizeTier`, `formatCount`, `formatRelativeTime`, `basename`,
+  `dirname`, `stripExt`).
+
 ## 0.2.2
 
 ### Fixed
