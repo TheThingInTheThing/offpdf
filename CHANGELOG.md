@@ -4,6 +4,13 @@ All notable project changes should be documented here.
 
 ## Unreleased
 
+### Accessibility
+
+- Label icon-only controls in the full-page PDF reader (zoom in/out, reset zoom,
+  previous/next match, clear search), give the find input an explicit accessible
+  name, and give page-thumbnail buttons descriptive names with `aria-current`
+  marking the selected page.
+
 ## 0.2.2
 
 ### Fixed
