@@ -4,6 +4,11 @@ All notable project changes should be documented here.
 
 ## Unreleased
 
+### Tests
+
+- Add unit coverage for the pure poster and paper-size helpers (`paperPt`,
+  `tileCount`, `gridFor`, `describeSize`).
+
 ## 0.2.2
 
 ### Fixed
